@@ -13,32 +13,42 @@
 
 ## Структура проекта
 ```sh
-╔ dev  
-║  
-╟═ fonts 
-╟══ futura 
-║   
-╟═ html  
-╟══ layout  
-╟═══ header.html  
-╟═══ footer.html  
-║  
-╟═ js  
-╟══ script.js  
-║  
-╟═ sass  
-╟══ mixin  
-╟═══ css3.sass
-╟═══ fonts.sass  
-╟═══ gradient.scss 
-║   
-╟══ page  
-╟═══ layout.sass  
-╟═══ main.sass  
-╟═══ reset.sass  
-║  
-╟══ variables  
-╟═══ color.scss  
-║  
-╟══ styles.scss  
-``` 
+┌ dev  
+│  
+├─ fonts 
+├── futura 
+│   
+├─ html  `отдельные блоки html кода вставляемые при помощи конструкции //= html/layout/header.html`  
+├── layout  
+├─── header.html  
+├─── footer.html  
+│  
+├─ js  
+├── script.js  `файл для сборки всех js-ов, использует конструкцию //=`  
+│  
+├─ sass  
+├── mixin  
+├─── css3.sass
+├─── fonts.sass  
+├─── gradient.scss 
+│   
+├── page  
+├─── layout.sass  
+├─── main.sass  
+├─── reset.sass  
+│  
+├── variables  
+├─── color.scss  
+│  
+├── styles.scss  `сборщик всех стилей, на выходе style.css`
+│  
+│  
+├ prod  
+├─ static  
+├─ index.html
+```
+
+## Инклуды
+`html` - //= папка/файл.html  
+`js` - //= папка/файл.js  
+`sass/css` - @import 'папка/файл' (для scss), @import 'папка/файл.css' (для css)
