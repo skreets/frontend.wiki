@@ -11,42 +11,9 @@
 [gulp-watch](https://www.npmjs.com/package/gulp-watch) — Будет нужен для наблюдения за изменениями файлов  
 [rimraf](https://www.npmjs.com/package/rimraf) — rm -rf для ноды
 
-## Структура проекта
-```sh
-┌ dev  
-│  
-├─ fonts 
-├── futura 
-│   
-├─ html  `отдельные блоки html кода вставляемые при помощи конструкции //= html/layout/header.html`  
-├── layout  
-├─── header.html  
-├─── footer.html  
-│  
-├─ js  
-├── script.js  `файл для сборки всех js-ов, использует конструкцию //=`  
-│  
-├─ sass  
-├── mixin  
-├─── css3.sass
-├─── fonts.sass  
-├─── gradient.scss 
-│   
-├── page  
-├─── layout.sass  
-├─── main.sass  
-├─── reset.sass  
-│  
-├── variables  
-├─── color.scss  
-│  
-├── styles.scss  `сборщик всех стилей, на выходе style.css`
-│  
-│  
-├ prod  
-├─ static  
-├─ index.html
-```
+## Сборщики
+`respond` - сборка для одного проекта  
+`desmob` - сборка для двух проектов (desktop/mobile)
 
 ## Инклуды
 `html` - //= папка/файл.html  
