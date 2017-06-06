@@ -18,4 +18,5 @@
 ## Инклуды
 `html` - //= папка/файл.html  
 `js` - //= папка/файл.js  
-`sass/css` - @import 'папка/файл' (для scss), @import 'папка/файл.css' (для css)
+`sass` - @import 'папка/файл'  
+`css` - @import 'папка/файл.css'
