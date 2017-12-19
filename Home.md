@@ -1,11 +1,13 @@
 ## Плагины
+`v3.0.0`  
+[gulp-haml](https://www.npmjs.com/package/gulp-haml) — для компиляции HAML  
 `v2.0.0`  
 [gulp-autoprefixer](https://www.npmjs.com/package/gulp-autoprefixer) — автоматически добавляет вендорные префиксы к CSS свойствам  
 [gulp-minify-css](https://www.npmjs.com/package/gulp-minify-css) — нужен для сжатия CSS кода  
 [gulp-imagemin](https://www.npmjs.com/package/gulp-imagemin) — для сжатия картинок  
 [imagemin-pngquant](https://www.npmjs.com/package/imagemin-pngquant) — дополнения к предыдущему плагину, для работы с PNG
 
-`v1.0.0`
+`v1.0.0`  
 [browser-sync](https://www.npmjs.com/package/browser-sync) — с помощью этого плагина мы можем легко развернуть локальный dev сервер с блэкджеком и livereload, а так же с его помощью мы сможем сделать тунель на наш localhost, что бы легко демонстрировать верстку заказчику  
 [gulp-uglify](https://www.npmjs.com/package/gulp-uglify) — будет сжимать JS  
 [gulp-sass](https://www.npmjs.com/package/gulp-sass) — для компиляции SCSS  
