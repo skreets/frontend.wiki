@@ -1,6 +1,7 @@
 ## Плагины
 `v3.0.0`  
 [gulp-haml](https://www.npmjs.com/package/gulp-haml) — для компиляции HAML  
+
 `v2.0.0`  
 [gulp-autoprefixer](https://www.npmjs.com/package/gulp-autoprefixer) — автоматически добавляет вендорные префиксы к CSS свойствам  
 [gulp-minify-css](https://www.npmjs.com/package/gulp-minify-css) — нужен для сжатия CSS кода  
